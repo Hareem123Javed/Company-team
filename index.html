@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meet Our Team | Creative Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="neon-text">NeonNest</div>
+    <h1>Meet Our Team</h1>
+    <p>We are a group of passionate creatives transforming ideas into visually stunning experiences. Let's introduce you to the minds behind the magic!</p>
+  </header>
+
+<section class="team">
+
+    <div style="align-self: flex-end; margin-bottom: 1rem;">
+    <select id="roleFilter" onchange="filterTeam()" class="filter-dropdown">
+      <option value="all">All Roles</option>
+      <option value="Creative Director">Creative Director</option>
+      <option value="UI/UX Designer">UI/UX Designer</option>
+      <option value="Graphic Designer">Graphic Designer</option>
+      <option value="Motion Artist">Motion Artist</option>
+      <option value="Social Media Manager">Social Media Manager</option>
+    </select>
+  </div>
+
+  <div class="team-row">
+    <div class="member"> <!-- Member 1 -->
+      <img src="m1.PNG" alt="Creative Director">
+      <div class="member-content">
+        <h3>Ava Rodriguez</h3>
+        <p class="role">Creative Director</p>
+        <p class="bio">Ava leads our creative vision with 10+ years of design innovation.</p>
+        <div class="socials">
+  <a href="https://www.linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+  <a href="https://twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+</div>
+
+      </div>
+    </div>
+
+    <div class="member"> <!-- Member 2 -->
+      <img src="m2.PNG" alt="UI/UX Designer">
+      <div class="member-content">
+        <h3>Leo Kim</h3>
+        <p class="role">UI/UX Designer</p>
+        <p class="bio">Leo crafts smooth and user-friendly interfaces with empathy and insight.</p>
+       <div class="socials">
+  <a href="https://www.linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+  <a href="https://twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+</div>
+
+      </div>
+    </div>
+
+    <div class="member"> <!-- Member 3 -->
+      <img src="m3.PNG" alt="Graphic Designer">
+      <div class="member-content">
+        <h3>Sara Ali</h3>
+        <p class="role">Graphic Designer</p>
+        <p class="bio">Sara creates captivating visuals that elevate our clients' brands.</p>
+        <div class="socials">
+  <a href="https://www.linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+  <a href="https://twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+</div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="team-row">
+    <div class="member"> <!-- Member 4 -->
+      <img src="m4.PNG" alt="Motion Artist">
+      <div class="member-content">
+        <h3>Amna Khalid</h3>
+        <p class="role">Motion Artist</p>
+        <p class="bio">Amna adds life to our visuals through stunning motion graphics.</p>
+       <div class="socials">
+  <a href="https://www.linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+  <a href="https://twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+</div>
+
+      </div>
+    </div>
+
+    <div class="member"> <!-- Member 5 -->
+      <img src="m5.PNG" alt="Social Media Manager">
+      <div class="member-content">
+        <h3>Aarav Sharma</h3>
+        <p class="role">Social Media Manager</p>
+        <p class="bio">Aarav keeps our brand buzzing across platforms with engaging content.</p>
+        <div class="socials">
+  <a href="https://www.linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+  <a href="https://twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+</div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+  <footer class="footer">
+    &copy; 2025 NeonNest. All rights reserved.
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
